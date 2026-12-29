@@ -115,6 +115,10 @@
       "查询语句": "type=\"subdomain\" && status_code=\"308\""
     },
     {
+      "题号": "M029-S010",
+      "查询语句": "banner=\"SSH-2.0-OpenSSH_6.1\""
+    },
+    {
       "题号": "M030-S003",
       "查询语句": "header=\"Set-Cookie:PHPSESSID\""
     },
@@ -159,6 +163,10 @@
       "查询语句": "cert=\"godaddy\" && domain!=\"\" && domain!=\"godaddy.com\""
     },
     {
+      "题号": "M041-S001",
+      "查询语句": "cert=\"google.com\" && is_honeypot=false && is_fraud=false"
+    },
+    {
       "题号": "M042-S003",
       "查询语句": "(cert.subject.cn*=\"*example.com*\" || cert.domain==\"example.com\")"
     },
@@ -193,6 +201,10 @@
     {
       "题号": "M050-S004",
       "查询语句": "org*=\"*Inc*\""
+    },
+    {
+      "题号": "M051-S001",
+      "查询语句": "country=\"US\" && org=\"OVH SAS\" && port=\"2087\" && title==\"WHM 登录\""
     },
     {
       "题号": "M052-S002",
@@ -247,6 +259,10 @@
       "查询语句": "country=\"JP\" && type=\"subdomain\" && is_domain=true && port=\"443\" && status_code=\"200\" && cert.is_valid=true && (title*=\"*大学*\" || title*=\"*学部*\" || title*=\"*研究*\" || body=\"入学案内\" || body=\"学生\")"
     },
     {
+      "题号": "M065-S004",
+      "查询语句": "domain==\"baidu.com\" && (title*=\"*系统*\" || title*=\"*平台*\" || title*=\"*登录*\" || title*=\"*管理*\" || title*=\"*API*\" || host*=\"*api*.baidu.com*\" || host*=\"*admin*.baidu.com*\" || host*=\"*dev*.baidu.com*\" || host*=\"*test*.baidu.com*\" || host*=\"*uat*.baidu.com*\" || host*=\"*pre*.baidu.com*\")"
+    },
+    {
       "题号": "M066-S006",
       "查询语句": "category=\"电子邮件系统\" && title=\"Mail\" && country!=\"US\""
     },
@@ -285,6 +301,10 @@
     {
       "题号": "M075-S006",
       "查询语句": "country=\"CN\" && is_domain=true && header=\"x-qiniu-zone\" && domain!=\"qiniudn.com\""
+    },
+    {
+      "题号": "M076-S004",
+      "查询语句": "title=\"\" && status_code=\"200\" && fid!=\"\" && icon_hash!=\"\" && is_domain=true && host*=\"*admin*\" && (domain*=\"*.cn\" || domain*=\"????.com\")"
     },
     {
       "题号": "M077-S009",
